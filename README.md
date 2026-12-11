@@ -1,26 +1,85 @@
+<div align="center">
 
-# Finance-1---UvA
-Link: **https://teejayye.github.io/Finance-1---UvA/**
+# 💶 Finance 1 Study Portal
 
+**Finance 1 for Business · University of Amsterdam · 2026–27**
 
+Everything you need for the final exam in one offline page: summaries, formulas, 718 practice questions, real past exams, and a mistake bank that brings back what you got wrong.
 
-PRACTICE QUESTIONS CANVAS x PEARSON **https://mylab.pearson.com/Student/DoAssignments.aspx?view=all**
+### 👉 [**Open the portal**](https://teejayye.github.io/Finance-1/) 👈
 
-A study site for **Finance 1 for Business - 6012B0422Y** (UvA).
+`https://teejayye.github.io/Finance-1/`
 
-Each week has:
+![Final exam](https://img.shields.io/badge/final%20exam-Mon%2014%20Dec%202026-2f6feb)
+![Offline](https://img.shields.io/badge/works-offline-success)
+![No tracking](https://img.shields.io/badge/tracking-none-lightgrey)
+![Single file](https://img.shields.io/badge/single-index.html-blueviolet)
 
-- a summary, formulas (marked as on the formula sheet or learn by heart) and a searchable glossary;
-- practice questions that explain every answer option;
-- a weekly quiz and the homework, step by step.
+</div>
 
-Exam practice:
+---
 
-- **Past papers**: 
-- **Mock midterms A, B and C**:
+## ✨ What's inside
 
-Good to know:
+| | Section | What you get |
+|---|---|---|
+| 🏠 | **Hub** | Exam countdown, exam format and grading, tick-off study plan, "Continue where I left off", what's new |
+| 📖 | **Summary** | Weeks 1–7 with *Key* and *Exam trap* boxes, plus what is and isn't on the final |
+| ∑ | **Formulas** | 84 formulas, marked *on the final formula sheet* or *learn by heart* |
+| 🧩 | **Theory & Glossary** | 64 theory cards and 181 terms, plus flashcards (cards you don't know come back more often) |
+| 🎯 | **Focus topics** | 39 topics rated *Very likely* to *Unlikely*, each with a reason |
+| ✏️ | **Practice** | Own topic checks and calculation drills. Filter by week and topic, run 10-question mixed drills, use the mistake bank (review after 1/3/7 days) |
+| 📝 | **Exams** | 8 real past exams (finals 2018 & 2016, resits 2016 & 2014, midterms) transcribed exactly, plus 8 practice exams, including 2 realistic finals and a half-length quick exam. Timer, answer sheet, flags and real grading |
+| 🏋️ | **Homework** | Tutorial homeworks 1–6 with worked answers |
+| 🅿️ | **Pearson** | Pearson assignments 1–6 as practice |
+| ❓ | **Course quizzes** | Canvas practice quizzes Ch 1–13, 26 & 27 with official answers, mastery paths, lecture examples |
+| 📈 | **Progress** | Score per topic, confidence calibration (Sure / Unsure / Guess), weakest topics first with "Practise these" |
 
-- **Progress is saved per browser** (localStorage): practice results, best scores and homework answers. Friends each have their own progress. Clearing browser data resets it.
-- **Exam dates** and a countdown are on the home page.
-- **Light/dark mode**: use the button at the top right.
+## 🧠 How questions work
+
+1. **Pick your confidence first:** Sure, Unsure or Guess
+2. **Stuck?** Two hints: the concept first, then the first step
+3. **Feedback** explains every option, with numbered calculation steps and a *Common trap* line
+4. **Review this →** jumps to the right part of the Summary
+5. **Wrong or guessed?** The question goes into the mistake bank and comes back after 1, 3 and 7 days
+
+## ⌨️ Shortcuts
+
+| Key | Action |
+|---|---|
+| `A`–`D` | Choose an option |
+| `Enter` | Check / next |
+| `N` | Next question |
+| `F` | Flag (exam mode) |
+| `H` | Hint |
+
+## 🗂️ Topics
+
+| Week | Chapters | Topics |
+|---|---|---|
+| 1 | Ch 1–3 | The corporation, financial statements, arbitrage |
+| 2 | Ch 4–6 | Time value of money, interest rates, bonds |
+| 3 | Ch 7–8 | Investment decision rules (NPV, IRR, payback), capital budgeting |
+| 5 | Ch 9–11 | Valuing stocks (DDM, total payout, DCF), risk and return, portfolios |
+| 6 | Ch 12–13 | CAPM in practice, market efficiency, alpha, investor behaviour |
+| 7 | Ch 26–27 | Working capital, cash conversion cycle, trade credit, short-term financing |
+
+## 🔒 Privacy
+
+- One self-contained `index.html`: no server, no accounts, no APIs, no tracking
+- Your progress is saved only in your own browser (`localStorage`). You can export, import or reset it in **Settings**
+- Works on laptop and phone, in light and dark mode
+
+## ⚠️ Good to know
+
+- Answers come from the official course materials. Where an exam has **no official key**, the portal says so clearly.
+- Old final exam answers come from **student-made** StudentWiki keys. Every answer was recalculated, and disagreements are marked in the portal.
+- Not affiliated with or endorsed by the University of Amsterdam. Course materials belong to their authors.
+
+---
+
+<div align="center">
+
+Made for studying · Good luck on the 14th! 🍀
+
+</div>
