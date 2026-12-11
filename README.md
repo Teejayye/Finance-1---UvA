@@ -6,7 +6,7 @@
 
 Everything you need for the final exam in one offline page: summaries, formulas, 718 practice questions, real past exams, and a mistake bank that brings back what you got wrong.
 
-### 👉 [**Open the portal**]([https://teejayye.github.io/Finance-1/](https://teejayye.github.io/Finance-1---UvA/)) 👈
+### 👉 [**Open the portal**]([https://teejayye.github.io/Finance-1---UvA/](https://teejayye.github.io/Finance-1---UvA/)) 👈
 
 `https://teejayye.github.io/Finance-1/`
 
