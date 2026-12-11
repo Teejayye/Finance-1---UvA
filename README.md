@@ -15,6 +15,10 @@ Everything you need for the final exam in one offline page: summaries, formulas,
 ![No tracking](https://img.shields.io/badge/tracking-none-lightgrey)
 ![Single file](https://img.shields.io/badge/single-index.html-blueviolet)
 
+[![Instagram](https://img.shields.io/badge/Instagram-@tjvk1802-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/tjvk1802/)
+
+**Made by [@tjvk1802](https://www.instagram.com/tjvk1802/)** · share it with your classmates, and tag me if it helped! 📸
+
 </div>
 
 ---
@@ -81,5 +85,7 @@ Everything you need for the final exam in one offline page: summaries, formulas,
 <div align="center">
 
 Made for studying · Good luck on the 14th! 🍀
+
+📸 Found this useful? Follow [**@tjvk1802**](https://www.instagram.com/tjvk1802/) on Instagram
 
 </div>
